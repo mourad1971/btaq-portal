@@ -14,8 +14,16 @@ h1{color:#D4AF37;margin:0 0 8px;font-size:28px}p{color:#CBD5E1;font-size:14px;li
 </head>
 <body><div class="card">
 <h1>βTAQ.AI</h1><p>Plateforme d'analyse financière et de suivi de portefeuille multi-marchés.</p>
-<a class="btn android" href="downloads/btaq-ai.apk" download>Télécharger pour Android (APK)</a>
+<a class="btn android" href="downloads/btaq-ai.apk" onclick="fetch('https://btaq-api.onrender.com/track/download',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({platform:'android_apk',source:'render_portal'}),keepalive:true}).catch(()=>{})" download>Télécharger pour Android (APK)</a>
 <a class="btn ios" href="app/">Ouvrir sur iPhone / Web (PWA)</a>
 <div class="note"><b>Installation rapide :</b><br>• <b>Android :</b> Ouvrez le fichier téléchargé et autorisez l'installation.<br>• <b>iPhone (Safari) :</b> Ouvrez le lien ci-dessus, touchez <b>Partager</b> puis <b>Sur l'écran d'accueil</b>.</div>
 </div></body></html>
+
+
+
+
+
+
+
+
 

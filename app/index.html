@@ -14,7 +14,7 @@
     This is a placeholder for base href that will be replaced by the value of
     the `--base-href` argument provided to `flutter build`.
   -->
-  <base href="/app/">
+  <base href="/">
 
   <meta charset="UTF-8">
   <meta content="IE=Edge" http-equiv="X-UA-Compatible">
@@ -54,11 +54,7 @@
     For more details:
     * https://docs.flutter.dev/platform-integration/web/initialization
   -->
-    <div id="btaq-apk-bar" style="position:fixed;bottom:10px;right:10px;z-index:9999;background:#0B2545;border:1px solid #D4AF37;border-radius:999px;padding:6px 12px;display:flex;align-items:center;gap:8px;box-shadow:0 4px 14px rgba(0,0,0,.45);font-family:sans-serif;font-size:12px;color:#fff;">
-    <a href="downloads/btaq-ai.apk" download="btaq-ai.apk" style="color:#D4AF37;font-weight:700;text-decoration:none;">⬇ Télécharger APK Android</a>
-    <span onclick="this.parentElement.remove()" style="cursor:pointer;opacity:.7;padding-left:4px;">✕</span>
-  </div>
-  <script>
+    <script>
     (function() {
       var curVer = null;
       function checkUpdate() {
